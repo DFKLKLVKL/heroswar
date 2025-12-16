@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Vikings Wars - Бой</title>
+</head>
+<body class="body_f">
+
+    <div class="fight-header">
+        <h1 class="fight-title">БИТВА ВИКИНГОВ</h1>
+        <div class="fight-info">
+            <span id="roundInfo">Раунд: 1</span>
+            <span id="turnInfo">Ход: Игрок</span>
+        </div>
+    </div>
+
+    <div class="arena_container">
+        <div class="arena_background"></div>
+        <div class="hero_container player_hero">
+            <div class="character_stats">
+                <div class="health_bar_container">
+                    <span class="stat_label">Здоровье:</span>
+                    <div class="health_bar">
+                        <div class="health_fill" id="playerHealthFill"></div>
+                        <span class="health_text" id="playerHealthText">100/100</span>
+                    </div>
+                </div>
+                <div class="energy_bar_container">
+                    <span class="stat_label">Энергия:</span>
+                    <div class="energy_bar">
+                        <div class="energy_fill" id="playerEnergyFill"></div>
+                        <span class="energy_text" id="playerEnergyText">100/100</span>
+                    </div>
+                </div>
+                <div class="character_name" id="playerName">Рагнар Лодброк</div>
+            </div>
+            <div class="character_sprite">
+                <img class="hero_sprite" id="playerSprite" src="img/hero1.png" alt="Герой игрока">
+                <div class="damage_popup" id="playerDamagePopup"></div>
+            </div>
+        </div>
+
+        <div class="hero_container enemy_hero">
+            <div class="character_stats">
+                <div class="health_bar_container">
+                    <span class="stat_label">Здоровье:</span>
+                    <div class="health_bar">
+                        <div class="health_fill" id="enemyHealthFill"></div>
+                        <span class="health_text" id="enemyHealthText">150/150</span>
+                    </div>
+                </div>
+                <div class="energy_bar_container">
+                    <span class="stat_label">Энергия:</span>
+                    <div class="energy_bar">
+                        <div class="energy_fill" id="enemyEnergyFill"></div>
+                        <span class="energy_text" id="enemyEnergyText">80/80</span>
+                    </div>
+                </div>
+                <div class="character_name" id="enemyName">Эрик Кровавый Топор</div>
+            </div>
+            <div class="character_sprite">
+                <img class="hero_sprite" id="enemySprite" src="img/enemyboss.png" alt="Враг">
+                <div class="damage_popup" id="enemyDamagePopup"></div>
+            </div>
+        </div>
+
+        <div class="battle_line"></div>
+        
+        <div class="battle_log">
+            <h3>Ход боя:</h3>
+            <div class="log_messages" id="battleLog">
+                <div class="log_message">Бой начался! Приготовьтесь сражаться!</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="btn_container">
+        <div class="skill_button" id="skill1" data-damage="15" data-energy="20">
+            <div class="skill_icon"><i class="fas fa-fist-raised"></i></div>
+            <div class="skill_info">
+                <h4>Удар топором</h4>
+                <p>Урон: 15</p>
+                <p>Энергия: 20</p>
+            </div>
+        </div>
+        
+        <div class="skill_button" id="skill2" data-damage="25" data-energy="40">
+            <div class="skill_icon"><i class="fas fa-bolt"></i></div>
+            <div class="skill_info">
+                <h4>Яростный натиск</h4>
+                <p>Урон: 25</p>
+                <p>Энергия: 40</p>
+            </div>
+        </div>
+        
+        <div class="skill_button" id="skill3" data-damage="35" data-energy="60">
+            <div class="skill_icon"><i class="fas fa-fire"></i></div>
+            <div class="skill_info">
+                <h4>Удар берсерка</h4>
+                <p>Урон: 35</p>
+                <p>Энергия: 60</p>
+            </div>
+        </div>
+        
+        <div class="skill_button" id="skill4" data-damage="10" data-energy="10">
+            <div class="skill_icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="skill_info">
+                <h4>Защита</h4>
+                <p>Восстановление: 15 HP</p>
+                <p>Энергия: 10</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="end_screen" id="endScreen">
+        <div class="end_content">
+            <h2 id="endTitle">ПОБЕДА!</h2>
+            <div class="end_stats">
+                <p>Победитель: <span id="winnerName"></span></p>
+                <p>Оставшееся здоровье: <span id="winnerHealth"></span></p>
+                <p>Раундов пройдено: <span id="totalRounds"></span></p>
+                <p>Всего нанесено урона: <span id="totalDamage"></span></p>
+            </div>
+            <div class="end_buttons">
+                <button class="end_btn restart_btn" id="restartBtn">
+                    <i class="fas fa-redo"></i> Сразиться снова
+                </button>
+                <button class="end_btn menu_btn" id="menuBtn">
+                    <i class="fas fa-home"></i> Выбор героя
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="fight-script.js"></script>
+</body>
+</html>

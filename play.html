@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>play</title>
+</head>
+<body class="body_f">
+    <div class="scrin_container">
+        <h2 class="section-title">Выберите своего героя</h2>
+        <div class="scrin_slider">
+            <button class="slider-btn left"><i class="fas fa-chevron-left"></i></button>
+            <div class="scrin_image">
+                <div class="character-card" data-hero="hero1">
+                    <img src="img/hero1.png" class="scr_img">
+                    <h3 class="character-name">Рагнар Лодброк</h3>
+                </div>
+                <div class="character-card" data-hero="hero2">
+                    <img src="img/hero2.png" class="scr_img">
+                    <h3 class="character-name">Бьёрн Железнобокий</h3>
+                </div>
+                <div class="character-card" data-hero="hero3">
+                    <img src="img/hero3.png" class="scr_img">
+                    <h3 class="character-name">Ивар Бескостный</h3>
+                </div>
+                <div class="character-card" data-hero="hero4">
+                    <img src="img/hero4.png" class="scr_img">
+                    <h3 class="character-name">Харальд Прекрасноволосый</h3>
+                </div>
+            </div>
+            <button class="slider-btn right"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        
+        <div class="selection-container">
+            <select name="hero" id="heroSelect" class="hero-select">
+                <option value="hero1">Рагнар Лодброк</option>
+                <option value="hero2">Бьёрн Железнобокий</option>
+                <option value="hero3">Ивар Бескостный</option>
+                <option value="hero4">Харальд Прекрасноволосый</option>
+            </select>
+            <button class="start_btn" id="startBtn">в бой</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer_inner">
+                <div class="footer_block">
+                    <h4 class="footer_title">Location</h4>
+                    <address class="footer_adress">
+                        <div><i class="fas fa-map-marker-alt"></i> r.Moonsa район, Балашика</div>
+                        <div><i class="fas fa-home"></i> улица Пушкина, дом Копотушкина</div>
+                    </address>
+                </div>
+                <div class="footer_block">
+                    <h4 class="footer_title">Social</h4>
+                    <div class="social">
+                        <a class="social_item" href="#"><img src="img/ig.png" alt="Instagram"></a>
+                        <a class="social_item" href="#"><img src="img/tw.png" alt="Twitter"></a>
+                        <a class="social_item" href="#"><img src="img/yt.png" alt="YouTube"></a>
+                    </div>
+                </div>
+                <div class="footer_block">
+                    <h4 class="footer_title">More Info</h4>
+                    <div class="footer_text">
+                        <p>The site was written by 1 person while he was sick with a cold during the holidays. All the characters used on the site are fictional.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer_copyright">
+            <div class="container">
+                <div class="text_copyright">
+                    It's all done in the name of a joke
+                    <div>Made with <i class="fas fa-heart"></i> <span>by NesQuchai</span></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

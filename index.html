@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Heros_War</title>
+</head>
+<body>
+    <div class="main-container">
+        <div class="intro_background">
+            <div class="container_m">
+                <div class="intro_inner">
+                    <div class="intro_text_container">
+                        <h1 class="intro_title">Heroes</h1>
+                        <h1 class="intro_title1">War</h1>
+                        <h2 class="intro_text">Поучавствуйте в средневековых боях волосатых и потных мужчин</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="btn_cont">
+        <button class="btn_start" onclick="window.location.href='play.html'">
+    <i class="fas fa-user"></i> выбор героя
+</button> 
+    </div>    
+    <div class="scrin_container">
+        <h2 class="section-title">выбери героя и отправляйся в бой</h2>
+        <div class="scrin_slider">
+            <button class="slider-btn left"><i class="fas fa-chevron-left"></i></button>
+            <div class="scrin_image">
+                <div class="character-card">
+                    <img src="img/hero1.png" class="scr_img">
+                    <h3 class="character-name">Рагнар Лодброк</h3>
+                </div>
+                <div class="character-card">
+                    <img src="img/hero2.png" class="scr_img">
+                    <h3 class="character-name">Бьёрн Железнобокий</h3>
+                </div>
+                <div class="character-card">
+                    <img src="img/hero3.png" class="scr_img">
+                    <h3 class="character-name">Ивар Бескостный</h3>
+                </div>
+                <div class="character-card">
+                    <img src="img/hero4.png" class="scr_img">
+                    <h3 class="character-name">Харальд Прекрасноволосый</h3>
+                </div>
+            </div>
+            <button class="slider-btn right"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <div class="otzv_container">
+        <h2 class="section-title">Отзывы игроков</h2>
+        <div class="otzyv_player_window">
+            <div class="otzv_item">
+                <div class="otzv_header">
+                    <span class="otzv_author">Ольга С.</span>
+                    <span class="otzv_date">15.05.2023</span>
+                </div>
+                <p class="otzv_text">Отличная игра! Графика потрясающая, а битвы заставляют сердце биться чаще. Жду новых обновлений!</p>
+            </div>
+            <div class="otzv_item">
+                <div class="otzv_header">
+                    <span class="otzv_author">Игорь В.</span>
+                    <span class="otzv_date">10.05.2023</span>
+                </div>
+                <p class="otzv_text">Наконец-то достойная игра про викингов! Атмосфера средневековья передана идеально. Спасибо разработчикам!</p>
+            </div>
+            <div class="otzv_item">
+                <div class="otzv_header">
+                    <span class="otzv_author">Алексей М.</span>
+                    <span class="otzv_date">05.05.2023</span>
+                </div>
+                <p class="otzv_text">Играю уже неделю, не могу оторваться! Особенно нравятся массовые битвы и прокачка персонажа.</p>
+            </div>
+            <div class="otzv_item">
+                <div class="otzv_header">
+                    <span class="otzv_author">Мария К.</span>
+                    <span class="otzv_date">01.05.2023</span>
+                </div>
+                <p class="otzv_text">Отличный саундтрек и детализация персонажей. Иногда бывают лаги, но в целом игра великолепна.</p>
+            </div>
+            <div class="otzv_item">
+                <div class="otzv_header">
+                    <span class="otzv_author">Дмитрий П.</span>
+                    <span class="otzv_date">28.04.2023</span>
+                </div>
+                <p class="otzv_text">Лучшая игра про викингов, в которую я играл! Сюжет захватывающий, геймплей разнообразный. Рекомендую!</p>
+            </div>
+            <div class="otzv_item">
+                <div class="otzv_header">
+                    <span class="otzv_author">Екатерина Л.</span>
+                    <span class="otzv_date">25.04.2023</span>
+                </div>
+                <p class="otzv_text">Покупала игру со скидкой и не пожалела! Провела уже больше 50 часов в игре и планирую продолжать.</p>
+            </div>
+            
+            <div class="add_otzv_form">
+                <h3>Оставить свой отзыв</h3>
+                <input type="text" class="my_otzv_author" placeholder="Ваше имя">
+                <textarea class="my_otzv_text" placeholder="Ваш отзыв..." rows="4"></textarea>
+                <button class="btn_submit">Отправить отзыв</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer_inner">
+                <div class="footer_block">
+                    <h4 class="footer_title">Location</h4>
+                    <address class="footer_adress">
+                        <div><i class="fas fa-map-marker-alt"></i> r.Moonsa район, Балашика</div>
+                        <div><i class="fas fa-home"></i> улица Пушкина, дом Копотушкина</div>
+                    </address>
+                </div>
+                <div class="footer_block">
+                    <h4 class="footer_title">Social</h4>
+                    <div class="social">
+                        <a class="social_item" href="#"><img src="img/ig.png" alt="Instagram"></a>
+                        <a class="social_item" href="#"><img src="img/tw.png" alt="Twitter"></a>
+                        <a class="social_item" href="#"><img src="img/yt.png" alt="YouTube"></a>
+                    </div>
+                </div>
+                <div class="footer_block">
+                    <h4 class="footer_title">More Info</h4>
+                    <div class="footer_text">
+                        <p>The site was written by 1 person while he was sick with a cold during the holidays. All the characters used on the site are fictional.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer_copyright">
+            <div class="container">
+                <div class="text_copyright">
+                    It's all done in the name of a joke
+                    <div>Made with <i class="fas fa-heart"></i> <span>by NesQuchai</span></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
